@@ -1,0 +1,51 @@
+
+/** {
+    background-color: rgb(255, 72, 0);
+  }
+
+  h1 {
+    color: red;
+    background-color: aliceblue;
+    
+  }
+  
+  p {
+    color: blue;
+    background-color: cornflowerblue;
+    
+  }
+
+body{
+    background-color:rgb(220, 160, 20)
+}
+*/
+#title{
+background-color: lightgreen;
+
+}
+
+.title{
+    background-color:brown   
+}
+
+.text {
+    background-color: limegreen;
+}
+img {
+  opacity: 0.5;
+}
+
+[src='8856.png'] {
+  background-color : black;
+  
+}
+[href]{
+  background-color: mediumorchid;
+}
+[href="#ColorVerde"]{
+  background-color:beige;
+}
+
+div .text-2{
+  background-color: blue;
+}
